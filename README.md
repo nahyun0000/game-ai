@@ -1,41 +1,20 @@
-이도🎈 Blank app template
 
-A simple Streamlit app template for you to modify!
+**RE:revolution — 버추얼 아이돌 소개**
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+RE:revolution은 가상과 현실을 연결하는 버추얼 아이돌 프로젝트입니다. 음악, 무대 연출, 팬 인터랙션을 결합해 새로운 엔터테인먼트 경험을 제공합니다.
 
-### How to run it on your own machine
+- **장르:** 팝 / 일렉트로닉
+- **활동형태:** 디지털 싱글 발매, 라이브 스트리밍 공연, 팬 이벤트
+- **특징:**
+  - 하이브리드 라이브: 실시간 퍼포먼스와 CG를 결합한 무대
+  - 팬 참여형 스토리텔링: 팬이 결정하는 이벤트 전개
+  - 멀티미디어 콘텐츠: MV, 비하인드, AR 필터
 
-Prerequisite: install `uv` if you don't already have it.
+## 소개 페이지 구성
 
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
+1. 음악과 MV 링크
+2. 최신 활동 소식
+3. 팬 참여 가이드
 
-1. Sync the dependencies
-
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
-
----
-
-## 체스 AI 앱 사용법
-
-필요 조건: Python 3.8+ (환경에 따라 조정), `streamlit` 및 `python-chess` 설치
-
-간단 실행 방법:
-
-```bash
-pip install streamlit python-chess
-streamlit run streamlit_app.py
-```
-
-앱에서 난이도(`Easy`, `Medium`, `Hard`)를 선택하고 플레이어 색상을 고른 뒤 수를 입력하면 AI가 응답합니다. 수 입력 예시: `e2e4` 또는 `Nf3`.
+원하시면 이 저장소에 소개 웹페이지(간단한 HTML/CSS 또는 Streamlit)를 추가해 드리겠습니다. 어떤 형식으로 만들까요? (예: `README.md`로 간단 소개, `index.html`로 정적 페이지, 또는 `streamlit_app.py`로 인터랙티브 페이지)
 
