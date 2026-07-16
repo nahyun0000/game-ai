@@ -1,11 +1,18 @@
 import streamlit as st
-import chess
-import chess.svg
-import streamlit.components.v1 as components
-from ai import select_move
 
 st.set_page_config(page_title="체스 AI", layout="wide")
 st.title("♟️ 체스 AI — 난이도 선택")
+
+try:
+    import chess
+    import chess.svg
+    import streamlit.components.v1 as components
+    from ai import select_move
+except ModuleNotFoundError as e:
+    st.error("필요한 패키지가 설치되어 있지 않습니다: {}".format(e.name))
+    st.info("로컬에서 실행하려면 `pip install -r requirements.txt`를 실행하거나, 배포 환경에 `requirements.txt`를 포함한 뒤 앱을 재배포하세요.")
+    st.stop()
+
 
 if 'board_fen' not in st.session_state:
     st.session_state.board_fen = chess.Board().fen()
